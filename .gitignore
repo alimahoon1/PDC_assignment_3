@@ -1,0 +1,25 @@
+# Binaries & build artifacts
+serial
+parallel
+*.o
+*.out
+serial_omp
+assoc
+membench
+*.bin
+gen
+pingpong
+
+# Windows & OS metadata
+*Zone.Identifier
+Thumbs.db
+.DS_Store
+
+# Temporary & execution scripts
+example.py
+__pycache__/
+*.pyc
+
+# Local environments / editors
+.vscode/
+.idea/
